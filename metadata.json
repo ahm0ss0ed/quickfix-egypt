@@ -1,0 +1,6 @@
+{
+  "name": "كويك فيكس مصر | QuickFix Egypt",
+  "description": "منصة كويك فيكس لطلب وإدارة خدمات الصيانة المنزلية في القاهرة والجيزة — السباكة، الكهرباء، التكييف، الدهانات، والنجارة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
